@@ -1,0 +1,8 @@
+# Django 4.2 (LTS) porque XAMPP trae MariaDB 10.4,
+# y Django 5 o superior ya no la acepta.
+Django>=4.2,<5.0
+djangorestframework>=3.15,<3.17
+djangorestframework-simplejwt>=5.3,<5.6
+django-cors-headers>=4.0,<4.10
+Pillow
+PyMySQL
