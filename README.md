@@ -39,20 +39,12 @@ python -m venv venv
 venv\Scripts\activate            # en Windows
 pip install -r requirements.txt
 python manage.py migrate         # crea las tablas en MySQL
+python manage.py guardar_imagenes # para usar las fotos reales y no placeholders
 python manage.py poblar          # carga datos de ejemplo + usuario admin
 python manage.py runserver
 ```
 
-### Guardar tus propias imágenes para `poblar`
-
-Si cambiaste las imágenes desde la página y quieres que `poblar` las use:
-
-```bash
-python manage.py guardar_imagenes
-```
-
-Copia la imagen actual de cada registro a la carpeta `backend/imagenes_poblar`.
-Desde ahí, cada vez que se ejecute `poblar` (en este u otro PC) usará esas imágenes.
+### API
 
 API funcionando en: http://127.0.0.1:8000/api/
 
